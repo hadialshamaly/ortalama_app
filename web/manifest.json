@@ -1,11 +1,11 @@
 {
-    "name": "ortalama_app",
-    "short_name": "ortalama_app",
+    "name": "Kütle Denkliği & Ortalama",
+    "short_name": "Kütle Denkliği",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0B1020",
+    "theme_color": "#0B1020",
+    "description": "Kütle Denkliği ve 1 Adet Net Ağırlık Hesaplama",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -70,6 +70,11 @@ flutter_launcher_icons:
   image_path: "assets/icon/app_logo.png"
   adaptive_icon_background: "#0F172A"
   adaptive_icon_foreground: "assets/icon/app_logo.png"
+  web:
+    generate: true
+    image_path: "assets/icon/app_logo.png"
+    background_color: "#0B1020"
+    theme_color: "#0B1020"
 
   # To add assets to your application, add an assets section, like this:
   # assets:
